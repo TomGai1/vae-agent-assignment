@@ -1,0 +1,8 @@
+.venv/
+data/
+outputs/
+.env
+.ipynb_checkpoints/
+__pycache__/
+build_notebook.py
+answers.md
